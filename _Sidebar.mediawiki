@@ -1,0 +1,10 @@
+__NOTOC__
+== Functions ==
+* [[Hooks|Hooks]]
+* [[Methods|Methods]]
+
+== Lists ==
+* [[Hooks List|List of Hooks]]
+
+== Tutorials ==
+* [[Get Started|Getting Started]]
