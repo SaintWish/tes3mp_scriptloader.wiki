@@ -6,6 +6,7 @@ __NOTOC__
 * [[Hooks|Hooks]]
 * [[Methods|Methods]]
 * [[Other|Other]]
+* [[Object|Object]]
 
 == Lists ==
 * [[Hooks List|List of Hooks]]
