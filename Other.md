@@ -17,3 +17,5 @@
 * scriptLoader.Reload([string] script ID)
     * > This will unregister and then register the selected script AKA reloading it.
     * > Untested, so it might not work at all.
+* scriptLoader.DefineScript()
+    * > This will define the script object.
