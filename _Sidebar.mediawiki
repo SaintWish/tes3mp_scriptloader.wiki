@@ -5,6 +5,7 @@ __NOTOC__
 == Functions ==
 * [[Hooks|Hooks]]
 * [[Methods|Methods]]
+* [[Other|Other]]
 
 == Lists ==
 * [[Hooks List|List of Hooks]]
