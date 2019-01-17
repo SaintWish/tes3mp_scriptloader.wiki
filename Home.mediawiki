@@ -2,6 +2,6 @@ Welcome to the tes3mp_scriptloader wiki! Here you will find documentation on the
 
 === Getting Started ===
 Here's a few links to help get started on making your scripts work with the scriptloader.
-* [[Started Scripting|Getting started with converting your script to use the script loader]]
+* [[Getting Started|Getting started with converting your script to use the script loader]]
 * [[Script Format|How your script should be formatted]]
 * [[Hooks List|List of hooks currently available]]
