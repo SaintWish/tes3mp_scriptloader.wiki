@@ -1,4 +1,3 @@
-## Getting started.
 * First take your main script file and put it in the addon's folder in your scripts folder. If the addon folder doesn't exist feel free to create one.
 * Open up your main script and put these lines in, I'll explain what each line is for.
 ```lua
