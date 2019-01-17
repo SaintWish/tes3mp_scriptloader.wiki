@@ -1,6 +1,6 @@
 __NOTOC__
 == Home ==
-* [https://github.com/SaintWish/tes3mp_scriptloader/wiki|Home]
+* [https://github.com/SaintWish/tes3mp_scriptloader/wiki Home]
 
 == Functions ==
 * [[Hooks|Hooks]]
