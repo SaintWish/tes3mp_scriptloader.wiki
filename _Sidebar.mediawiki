@@ -7,4 +7,4 @@ __NOTOC__
 * [[Hooks List|List of Hooks]]
 
 == Tutorials ==
-* [[Get Started|Getting Started]]
+* [[Getting Started|Getting Started]]
