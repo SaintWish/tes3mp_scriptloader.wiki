@@ -11,3 +11,4 @@ __NOTOC__
 
 == Tutorials ==
 * [[Getting Started|Getting Started]]
+* [[Script Format|Formatting Your Script]]
