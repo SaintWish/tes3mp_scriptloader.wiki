@@ -7,6 +7,8 @@
   * > When player connected to server
 * OnPlayerDisconnect([playerID] pid)
   * > When player disconnects from the server
+* OnPlayerLoginFinish([playerID] pid)
+  * > Called when a player is finished logging in.
 * OnPlayerResurrect([playerID] pid)
   * > When player resurrects from the dead.
 * OnPlayerSendMessage([playerID] pid, [string]message)
